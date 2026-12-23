@@ -1,0 +1,5 @@
+[
+  {"case_id": "DEMO-A", "complete": true, "sample_score": 3, "source":"synthetic"},
+  {"case_id": "DEMO-B", "complete": false, "sample_score": null, "source":"synthetic"},
+  {"case_id": "DEMO-C", "complete": true, "sample_score": 4, "source":"synthetic"}
+]

@@ -1,0 +1,4 @@
+campaign_id,channel,impressions,clicks,source
+SYN001,search,1200,28,synthetic
+SYN002,social,900,,synthetic
+SYN003,display,700,9,synthetic

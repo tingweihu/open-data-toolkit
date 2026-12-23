@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.env
+.env.*
+data/
+private/
+*.local.*
+.DS_Store
